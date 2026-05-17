@@ -1,0 +1,60 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   README.md
+#	new file:   __pycache__/data_preprocessing.cpython-312.pyc
+#	new file:   __pycache__/eda.cpython-312.pyc
+#	new file:   __pycache__/ml_models.cpython-312.pyc
+#	new file:   __pycache__/transformer_models.cpython-312.pyc
+#	new file:   airline_reviews.csv
+#	new file:   app.py
+#	new file:   aws_utils.py
+#	new file:   data/airline_reviews_processed.csv
+#	new file:   data_preprocessing.py
+#	new file:   dl_models.py
+#	new file:   eda.py
+#	new file:   ml_models.py
+#	new file:   outputs/eda/aspect_heatmap.png
+#	new file:   outputs/eda/critical_severity_trend.png
+#	new file:   outputs/eda/monthly_complaint_trend.png
+#	new file:   outputs/eda/rating_vs_severity_boxplot.png
+#	new file:   outputs/eda/recommended_vs_severity.png
+#	new file:   outputs/eda/review_length_distribution.png
+#	new file:   outputs/eda/review_length_per_severity.png
+#	new file:   outputs/eda/risk_distribution.png
+#	new file:   outputs/eda/seat_type_vs_severity.png
+#	new file:   outputs/eda/sentiment_distribution.png
+#	new file:   outputs/eda/sentiment_vs_recommended.png
+#	new file:   outputs/eda/sentiment_vs_severity.png
+#	new file:   outputs/eda/severity_by_airline.png
+#	new file:   outputs/eda/severity_distribution.png
+#	new file:   outputs/eda/top_tfidf_keywords.png
+#	new file:   outputs/eda/traveller_type_vs_severity.png
+#	new file:   outputs/eda/wordcloud_critical.png
+#	new file:   outputs/eda/wordcloud_low.png
+#	new file:   outputs/models/ml/ml_comparison_table.csv
+#	new file:   outputs/models/ml/risk_LogisticRegression.pkl
+#	new file:   outputs/models/ml/risk_RandomForest.pkl
+#	new file:   outputs/models/ml/risk_XGBoost.pkl
+#	new file:   outputs/models/ml/severity_LinearSVM_bow_cm.png
+#	new file:   outputs/models/ml/severity_LinearSVM_tfidf_cm.png
+#	new file:   outputs/models/ml/severity_LogisticRegression_bow_cm.png
+#	new file:   outputs/models/ml/severity_LogisticRegression_tfidf_cm.png
+#	new file:   outputs/models/ml/severity_MultinomialNB_bow_cm.png
+#	new file:   outputs/models/ml/severity_MultinomialNB_tfidf_cm.png
+#	new file:   outputs/models/ml/severity_bow_LinearSVM.pkl
+#	new file:   outputs/models/ml/severity_bow_LogisticRegression.pkl
+#	new file:   outputs/models/ml/severity_bow_MultinomialNB.pkl
+#	new file:   outputs/models/ml/severity_tfidf_LinearSVM.pkl
+#	new file:   outputs/models/ml/severity_tfidf_LogisticRegression.pkl
+#	new file:   outputs/models/ml/severity_tfidf_MultinomialNB.pkl
+#	new file:   requirements.txt
+#	new file:   train_pipeline.py
+#	new file:   transformer_models.py
+#
