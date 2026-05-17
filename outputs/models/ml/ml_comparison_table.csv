@@ -1,0 +1,10 @@
+Task,Model,Feature,Accuracy,Macro F1,ROC-AUC
+Severity,bow_LogisticRegression,BOW,0.8885,0.6369,---
+Severity,bow_LinearSVM,BOW,0.8729,0.5885,---
+Severity,bow_MultinomialNB,BOW,0.7515,0.4836,---
+Severity,tfidf_LogisticRegression,TFIDF,0.9046,0.724,---
+Severity,tfidf_LinearSVM,TFIDF,0.9041,0.6447,---
+Severity,tfidf_MultinomialNB,TFIDF,0.7662,0.4563,---
+Risk,LogisticRegression,TF-IDF,---,0.9788,0.9898
+Risk,RandomForest,TF-IDF,---,0.9756,0.9927
+Risk,XGBoost,TF-IDF,---,0.9953,0.9985
